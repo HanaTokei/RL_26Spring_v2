@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Large/generated training outputs. Keep the curated artifacts under
+# runs/sac_v4_clean, but do not commit fresh checkpoints or TensorBoard logs.
+runs/**/checkpoints/
+runs/**/tb/
+*.log.tmp
